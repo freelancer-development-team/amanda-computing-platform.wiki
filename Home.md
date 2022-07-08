@@ -2,3 +2,5 @@
 ## What is Amanda?
 
 Amanda Computing Platform is an environment for the development of programming languages, in a fashion somewhat similar to that of LLVM. The project is architected in a layered style, with libraries providing most of the basic services, then building more advanced services and tools on top of that. Currently, the project aims to provide a JIT runtime environment with a well defined and consistent binary representation and the reference implementation for the Amanda Programming Language.
+The idea behind Amanda is to develop an extensible infrastructure for programming language development. This goal is somewhat achieved by the means of using a layered architecture based on service providing libraries. For achieving this purpose, it is provided a virtual machine, a binary utilities library, a frontend helper library, a machine-independent intermediate representation based on SSA, several optimization algorithms, data structures, smart pointers, reflection, dynamic linking, multithreading, stream based I/O and many other features.
+ 
